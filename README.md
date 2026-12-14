@@ -96,6 +96,23 @@ A hands-on Blue Team environment designed to explore security telemetry, attack 
 
 ---
 
+## 📜 Certifications
+
+[![CCSP](https://img.shields.io/badge/ISMS_Forum-CCSP-0056A3?style=for-the-badge&logoColor=white)](https://www.ismsforum.es/certificaciones/ccsp)
+
+## 📜 Certifications
+
+[![CCSP](https://img.shields.io/badge/ISMS_Forum-CCSP-0056A3?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/badges/e9cb87e6-36be-4da4-b350-6be32e75020f/linked_in_profile)
+
+### Certified Cyber Security Professional (CCSP)
+
+- **Issued by:** ISMS Forum Spain
+- Professional certification recognizing knowledge and competencies in cybersecurity, information security management, and risk management.
+- 🏅 [Verify my credential on Credly](https://www.credly.com/badges/e9cb87e6-36be-4da4-b350-6be32e75020f/linked_in_profile)
+- 🔗 [Official Certification](https://www.ismsforum.es/certificaciones/ccsp)
+
+---
+
 ## 🤝 Let's Connect
 
 I'm interested in technical cybersecurity opportunities, particularly in SOC operations, Blue Team, and security monitoring.
