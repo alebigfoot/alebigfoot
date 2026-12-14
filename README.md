@@ -1,11 +1,14 @@
 # Hi, I'm Alejandra García 👋
 
-### Cybersecurity Analyst | SOC / Blue Team
+### SOC Analyst L1 | Blue Team | Threat Detection & Security Monitoring
 
 I'm a cybersecurity professional focused on **SOC operations, security monitoring, alert triage, and threat detection**.
 
-I have experience working with security monitoring tools in a consulting environment, and I'm continuously developing my technical skills through hands-on projects and a personal SOC lab.
-At this moment I'm currently working as L1 SOC Analyst. 
+I'm a SOC Analyst L1 based in Spain, focused on defensive cybersecurity, security monitoring, alert triage, and incident investigation.
+
+My professional background combines experience in cybersecurity consulting at Deloitte with my current role in SOC operations at Tecnek.
+
+Beyond my professional work, I maintain a personal SOC laboratory where I explore threat detection, develop custom detection rules, and investigate real-world attack telemetry collected through honeypots.
 
 * 🔭 **Currently working on:** A personal SOC lab with Wazuh and T-Pot
 * 🛡️ **Focus areas:** SIEM monitoring, alert triage, security event analysis, and incident escalation
@@ -54,6 +57,16 @@ A hands-on Blue Team environment designed to explore security telemetry, attack 
 ---
 
 ## 💼 Professional Experience
+
+### Tecnek — SOC Analyst L1
+
+*December 2026 – Present*
+
+- Monitor and triage **security alerts and events** within a Security Operations Center (SOC).
+- Perform **initial incident analysis**, assessing severity, potential impact, and false positives.
+- Investigate suspicious activity through **log analysis and security event correlation**.
+- Document findings, manage security tickets, and escalate relevant incidents to higher-level analysts.
+- Follow established **incident response procedures and SOC playbooks**, collaborating with other analysts to support daily security operations.
 
 ### Deloitte — Cybersecurity
 
