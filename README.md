@@ -5,6 +5,7 @@
 I'm a cybersecurity professional focused on **SOC operations, security monitoring, alert triage, and threat detection**.
 
 I have experience working with security monitoring tools in a consulting environment, and I'm continuously developing my technical skills through hands-on projects and a personal SOC lab.
+At this moment I'm currently working as L1 SOC Analyst. 
 
 * 🔭 **Currently working on:** A personal SOC lab with Wazuh and T-Pot
 * 🛡️ **Focus areas:** SIEM monitoring, alert triage, security event analysis, and incident escalation
